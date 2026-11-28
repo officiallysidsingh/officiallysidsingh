@@ -1,6 +1,10 @@
 [![Typing SVG For Hello](https://readme-typing-svg.demolab.com?font=Shantell+Sans&weight=500&size=70&duration=3000&pause=300&color=FA8B00&background=15151500&center=true&vCenter=true&width=1500&height=100&lines=Hey+there!!;I'm+Siddharth+%F0%9F%91%8B)](https://readme-typing-svg.demolab.com?font=Shantell+Sans&weight=500&size=70&duration=3000&pause=300&color=FA8B00&background=15151500&center=true&vCenter=true&width=1500&height=100&lines=Hey+there!!;I'm+Siddharth+%F0%9F%91%8B)
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/officiallysidsingh?cardType=level-alternate&theme=vision-friendly-dark&preferLogin=false&Border=151515&Text=FDFDFD&Title=FA8B00&Background=151515&Ring=FA8B00&center=true)](https://awesome-github-stats.azurewebsites.net/user-stats/officiallysidsingh?cardType=level-alternate&theme=vision-friendly-dark&preferLogin=false&Border=151515&Text=FDFDFD&Title=FA8B00&Background=151515&Ring=FA8B00&center=true)
+<div align="center">
+
+[![My GitHub Streak](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&exclude_days=Sun&card_width=500&card_height=200)](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&card_width=700&card_height=300)
+
+</div>
 
 ## Technologies I've Worked On
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">  <img src="https://img.shields.io/badge/express.js%20-%23404d59.svg?&style=for-the-badge" alt="ExpressJs">  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node">

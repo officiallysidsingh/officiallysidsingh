@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![My GitHub Streak](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&exclude_days=Sun&card_width=500&card_height=200)](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&card_width=700&card_height=300)
+[![My GitHub Streak](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&exclude_days=Sun&card_width=500&card_height=200)](https://streak-stats.demolab.com/?user=officiallysidsingh&theme=radical&hide_border=true&border_radius=20&timezone=IST&short_numbers=true&exclude_days=Sun&card_width=500&card_height=200)
 
 </div>
 
